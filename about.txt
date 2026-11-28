@@ -1,0 +1,33 @@
+THE LOCKER HEIST
+Detective Game Made With OOP
+
+Made By:
+Uswah Fatima 25F-3073
+Maheen Waheed 25F-3040
+
+Course: CL1004 Object Oriented Programming
+Section: BSE 3A
+Group: 5
+Semester: Fall 2026
+Lab Instructor: Mozeb Ahmed Khan
+
+About Game:
+A rich business man did a party at his cottage
+In the party his locker in the Study Room got robbed
+The locker had important documents and money
+8 people were in the cottage and 1 of them is the culprit
+The PA of the owner hired you as detective to find the culprit
+
+How To Play:
+Visit 7 locations and each gives 1 letter and its position
+Interview 8 people and each gives 1 letter and its position
+Victim also gives a letter but he is not a suspect
+Put the letters on the Scrabble board at their position
+When a row is full make the word
+Both words together tell the role of the culprit
+Accuse the culprit before credibility or turns finish
+
+Choose Rules from Main Menu to read all rules
+Choose New Game from Main Menu to start
+
+Good Luck Detective
